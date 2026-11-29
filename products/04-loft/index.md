@@ -5,10 +5,10 @@ summary_ko: 망 환경에 따라 끊김 없는 프로토콜 교체를 지원하�
 summary_en: A macOS menubar NAS mounter that seamlessly bridges multiple protocols
 ---
 
-![LOFT menu bar with two disks, connection status and Auto (by priority) mode](menubar.webp)
+![LOFT menu bar with two disks, connection status, Auto (by priority) mode and Edit Disk](menubar.webp)
 
-![Disks settings tab with prioritized SMB, WebDAV and FTPS routes, each with its own Test button](settings-disks.webp)
+![Disks settings tab listing each disk with its status, routes, Connect or Disconnect, Edit and Delete](settings-disks.webp)
 
 ![Accounts settings tab with saved accounts shared across disks and routes](settings-accounts.webp)
 
-![Timing settings tab with retry and settle delays and automatic update options](settings-timing.webp)
+![General settings tab with Launch at Login, retry and settle delays and automatic update options](settings-general.webp)
